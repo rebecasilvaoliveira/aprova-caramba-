@@ -1,0 +1,8 @@
+APROVA, CARAMBA! — versão inicial
+
+1. Abra index.html no navegador para experimentar no computador.
+2. Para publicar no GitHub Pages, envie TODOS os arquivos desta pasta para a raiz de um repositório e ative Settings > Pages > Deploy from a branch > main / root.
+3. Abra o endereço HTTPS publicado no Chrome do celular. No menu, escolha Instalar aplicativo ou Adicionar à tela inicial, se disponível.
+4. O progresso é salvo localmente no navegador. Use Configurações > Exportar backup para guardar seus dados. Não há sincronização entre aparelhos.
+
+Limitações desta versão: banco inicial com questões autorais, não uma cópia das provas oficiais; links para provas do Inep. As aulas têm explicações introdutórias apenas em alguns tópicos. Correção de redação manual por competências, sem IA integrada. Repertórios fixos, sem notificações push. Cronograma sugerido e revisões internas. Conteúdos e questões precisam de expansão para cobrir integralmente o ENEM. Não há estimativa TRI. Domingo é descanso e sábado é redação.
